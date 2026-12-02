@@ -20,7 +20,7 @@ body { background: #fff; color: #000; font-family: Helvetica Neue, Helvetica, Ar
     <div class="translations-content-container">
       <div class="container">
         <div class="tab-content translations-content-item en visible" id="en">
-          <p>Last updated: November 22, 2026</p>
+          <p>Last updated: December 2, 2026</p>
           <p>This Privacy Policy describes how Tabak Development ("We", "Us" or "Our") collects, uses and shares
             information when You use the School timetable application for Android and iOS (the "Application"), and
             which rights You have.</p>
@@ -28,7 +28,8 @@ body { background: #fff; color: #000; font-family: Helvetica Neue, Helvetica, Ar
             sign in, Your timetables are stored on Our server so they can be synced between Your devices and shared
             with the members of Your Plus Family. Plus is an optional paid upgrade bought through Google Play. With
             Plus You can fill in a timetable from a photo of a paper timetable: the photo is read once and not
-            stored. We do not show ads, do not sell data and do not use analytics or tracking.</p>
+            stored. We do not show ads and do not sell data. The Application asks once whether You want to share anonymous
+            usage statistics; they are off unless You agree, and You can change that at any time in Settings.</p>
           <h1>Who is responsible</h1>
           <p>Tabak Development (Šemsudin Tafilović) is the controller of the personal data processed through the
             Application. Contact: <a href="mailto:tabakdevelopment@gmail.com">tabakdevelopment@gmail.com</a>.</p>
@@ -42,7 +43,8 @@ body { background: #fff; color: #000; font-family: Helvetica Neue, Helvetica, Ar
           <h2>Without an account</h2>
           <p>Everything You enter – profiles, subjects, lessons, bell times, tests, homework and other events,
             grades and the class book – is stored only in the Application's database on Your device. We do not
-            receive it. Reminders are planned and shown by Your device.</p>
+            receive it. Reminders are planned and shown by Your device. The only exception are the optional usage
+            statistics described below, which You switch on Yourself.</p>
           <h2>With an account (Google or email sign-in)</h2>
           <ul>
             <li>
@@ -106,6 +108,35 @@ body { background: #fff; color: #000; font-family: Helvetica Neue, Helvetica, Ar
                 time and error codes) to run the service securely and fix errors.</p>
             </li>
           </ul>
+          <h2>Usage statistics (only if You agree)</h2>
+          <p>After the first start the Application asks whether You want to share anonymous usage statistics, with or
+            without an account. Until You choose "Share", nothing is collected or sent, and You can change Your answer
+            at any time in Settings. If You agree, the Application uses Google's Firebase Analytics, which receives:</p>
+          <ul>
+            <li>
+              <p><strong>Which settings are in use:</strong> theme, start screen, week layout, app language, role
+                (student, parent or teacher), whether You are signed in, whether You have Plus or Plus Family, how many
+                timetables You have (1, 2, or 3 or more), whether alternating weeks and custom terms are used, and
+                whether reminders, merged notifications, lesson silence, the "now and next" notification and calendar
+                sync are on or off. Only these fixed values are sent, never text You typed.</p>
+            </li>
+            <li>
+              <p><strong>Which features were used:</strong> an event name, without any details, when You for example
+                scan a timetable photo, share, import or export a file, add a grade, an activity, a final grade or an
+                event, edit bell times, invite a family member, open the Plus screen, the family overview, the class
+                book, the calendar or the lessons calendar, or switch a timetable.</p>
+            </li>
+            <li>
+              <p><strong>Device and app data that Firebase collects automatically:</strong> a random app instance ID
+                that identifies this installation, the app version, the device model, the Android version, the
+                language and an approximate country, and when the Application was first opened and used. We do not
+                send Your name, email address, account ID, timetable content or grades, or the advertising ID, and We
+                do not link this data to Your account.</p>
+            </li>
+          </ul>
+          <p>We use it only to see which features and settings are used and which are not, so the Application can be
+            made simpler. It is not used for advertising or profiling; Google signals and the sharing of this data
+            with other Google products are switched off. Google keeps it for 2 months.</p>
           <h2>Permissions on Your device</h2>
           <ul>
             <li><strong>Notifications</strong> – to show reminders for tests, homework and other events.</li>
@@ -139,6 +170,10 @@ body { background: #fff; color: #000; font-family: Helvetica Neue, Helvetica, Ar
             <li>To keep the service secure and working, including seeing which app versions are still in use and
               limiting how many sign-in codes can be requested per email address and device to prevent abuse
               (legitimate interest, Art. 6(1)(f) GDPR).</li>
+            <li>To see which features and settings are used (usage statistics), only if You agree (consent, Art.
+              6(1)(a) GDPR, which also covers access to Your device under the ePrivacy rules). You can withdraw it at
+              any time in Settings; this does not affect what happened before. The Application works the same
+              whether You agree or not.</li>
           </ul>
           <p>We do not use the data for advertising, profiling or automated decisions.</p>
           <h1>Service providers</h1>
@@ -153,7 +188,8 @@ body { background: #fff; color: #000; font-family: Helvetica Neue, Helvetica, Ar
               does not use them to train its models and keeps them only for a limited period under its commercial
               terms. The transfer outside the European Union is covered by the EU Standard Contractual Clauses.</li>
             <li><strong>Google</strong> – Google sign-in (if You choose it), Google Play for purchases of Plus,
-              Firebase Cloud Messaging for sync signals, and storage of Our encrypted backups in Google Drive (Google
+              Firebase Cloud Messaging for sync signals, Firebase Analytics for the usage statistics You agreed to (see
+              "Usage statistics"), and storage of Our encrypted backups in Google Drive (Google
               cannot read their content). Google may process data outside the European Union under appropriate
               safeguards (EU Standard Contractual Clauses).</li>
           </ul>
@@ -179,11 +215,14 @@ body { background: #fff; color: #000; font-family: Helvetica Neue, Helvetica, Ar
             <li>Timetable photos are not stored by Us: each one is discarded as soon as it has been read.</li>
             <li>Photo scan counts are deleted after 13 months, and with Your account.</li>
             <li>Technical logs are deleted automatically after a short period.</li>
+            <li>Usage statistics are kept by Google for 2 months. If You switch them off in Settings or delete all
+              data, the Application stops sending and resets the app instance ID, so older statistics can no longer
+              be linked to this installation.</li>
           </ul>
           <h1>Your rights</h1>
           <p>Under the GDPR and similar laws You have the right to access, correct, delete and export Your data, to
             restrict or object to processing, and to complain to a data protection authority. You can correct and
-            delete data directly in the Application. For other requests write to <a
+            delete data directly in the Application, and withdraw Your consent to usage statistics in Settings. For other requests write to <a
               href="mailto:tabakdevelopment@gmail.com">tabakdevelopment@gmail.com</a>.</p>
           <h1>Children</h1>
           <p>The Application helps students, parents and teachers organise school. It contains no ads and no chat.
