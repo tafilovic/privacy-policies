@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Tabla – School timetable</title>
+  <meta name="description" content="Tabla – your school timetable, events and grades.">
+  <meta property="og:title" content="Tabla – School timetable">
+  <meta property="og:description" content="Your school timetable, events and grades.">
+  <meta property="og:type" content="website">
+  <style>
+    :root { --bg: #fff; --fg: #111; --muted: #555; --btn: #553df4; --btn-fg: #fff; --line: #e3e3e3 }
+    @media (prefers-color-scheme: dark) { :root { --bg: #121212; --fg: #f2f2f2; --muted: #b0b0b0; --line: #2c2c2c } }
+    body { background: var(--bg); color: var(--fg); font-family: Helvetica Neue, Helvetica, Arial, sans-serif; font-size: 16px; line-height: 24px; margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center }
+    main { width: 90%; max-width: 420px; text-align: center; padding: 32px 0 }
+    h1 { font-size: 32px; line-height: 40px; margin: 0 0 4px }
+    p { margin: 0 0 24px; color: var(--muted) }
+    .stores { display: flex; flex-direction: column; gap: 12px }
+    .store { display: block; padding: 14px 20px; border-radius: 12px; background: var(--btn); color: var(--btn-fg); font-weight: 700; text-decoration: none }
+    .store:hover, .store:focus { opacity: .9 }
+    .note { margin-top: 20px; font-size: 14px; line-height: 20px; color: var(--muted) }
+    [hidden] { display: none !important }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Tabla</h1>
+    <p>School timetable</p>
+
+    <!-- Opening this page on a phone sends it straight to its store (script below). Everything else sees both buttons. -->
+    <div class="stores" id="stores">
+      <a class="store" id="play" href="https://play.google.com/store/apps/details?id=rs.tafilovic.timetable">Get it on Google Play</a>
+      <!-- App Store: set APP_STORE_URL in the script below when the app is live, then remove "hidden" here. -->
+      <a class="store" id="appstore" href="#" hidden>Download on the App Store</a>
+    </div>
+    <p class="note" id="soon" hidden>The iPhone version is coming soon.</p>
+  </main>
+
+  <script>
+    // Fill in when the iOS app is published, e.g. 'https://apps.apple.com/app/id1234567890'. Empty = not live yet.
+    var APP_STORE_URL = '';
+    var PLAY_URL = 'https://play.google.com/store/apps/details?id=rs.tafilovic.timetable';
+
+    var ua = navigator.userAgent || '';
+    var isAndroid = /Android/i.test(ua);
+    // iPadOS 13+ reports itself as a Mac, with a touch screen.
+    var isIos = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+    var appstore = document.getElementById('appstore');
+    if (APP_STORE_URL) {
+      appstore.href = APP_STORE_URL;
+      appstore.hidden = false;
+    }
+
+    if (isAndroid) {
+      // replace(): the Back button must not return to this page and bounce forward again.
+      window.location.replace(PLAY_URL);
+    } else if (isIos) {
+      if (APP_STORE_URL) {
+        window.location.replace(APP_STORE_URL);
+      } else {
+        // No App Store listing yet: do not send an iPhone to Google Play.
+        document.getElementById('stores').hidden = true;
+        document.getElementById('soon').hidden = false;
+      }
+    }
+  </script>
+</body>
+
+</html>
